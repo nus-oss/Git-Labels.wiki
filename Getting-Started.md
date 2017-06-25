@@ -15,4 +15,4 @@ manifest.json - **/**
 If you need to download the project, please navigate to this [**link**](../#download) for more information.
 
 ## What's next?
-You can read our [How it works?](./how-it-works%3F) page to read about the technical part of the Git Labels project.
+You can look at our [How it works?](./how-it-works%3F) page to read about the technical part of the Git Labels project.
