@@ -7,4 +7,4 @@ This wiki is the main source of information for developers working with (or cont
 ## Quick Navigation
 [Getting Started](./Getting-Started)
 
-[How it works?](#)
+[How it works?](./How-it-works%3F)
