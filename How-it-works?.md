@@ -4,7 +4,7 @@
 3. [**Built with**](#built-with)
 
 ## Architecture
-![](https://github.com/jiajunGit/Git-Labels/blob/master/readme-resources/images/overview.png)
+![](https://github.com/GitHubExtensions/Git-Labels/blob/master/readme-resources/images/overview.png)
 
 ## Components
 
