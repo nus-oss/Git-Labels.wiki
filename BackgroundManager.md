@@ -7,7 +7,7 @@
 6. [**What does BackgroundManager do?**](#what-does-backgroundmanager-do)
 
 ## Description
-The BackgroundManager exists in the [background page](https://developer.chrome.com/extensions/background_pages) of the google chrome extension. Only **ONE** instance of the background page (Another instance of the background page would be spawned for pages in incognito mode) will exist for the lifetime of an extension until it is terminated by disabling the extension or closing all chrome browser instances. The BackgroundManager's role in the extension is to listen for url changes in the chrome tabs and inform [content scripts](https://developer.chrome.com/extensions/content_scripts) using chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage).
+The BackgroundManager exists in the [background page](https://developer.chrome.com/extensions/background_pages) of the google chrome extension. Only **ONE** instance of the background page (Another instance of the background page would be spawned for pages in incognito mode) will exist for the lifetime of an extension until it is terminated by disabling the extension or closing all chrome browser instances. The BackgroundManager's role in the extension is to listen for url changes in the chrome tabs and inform [content scripts](https://developer.chrome.com/extensions/content_scripts) using chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage) once Github urls are detected.
 
 ## How is it enabled?
 By adding an entry like shown below to the manifest file:
