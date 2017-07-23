@@ -8,7 +8,7 @@
 
 ## Components
 
-1.  ### [BackgroundManager](../BackgroundManager)
+1.  ### [BackgroundManager](./BackgroundManager)
     The **BackgroundManager** runs as a background script in the background page listening for changes in URL. When the URL of any google chrome browser tab changes, the callback function `handleURLChange()` will be called. This function parses the URL received and sends a process-the-page message to the **PageControlDelegator** component if the URL is within GitHub's domain otherwise, it goes back to sleep until another URL change event occurs.
 
 2.  ### PageControlDelegator
