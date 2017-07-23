@@ -1,3 +1,11 @@
+## Contents
+1. [**Description**](#description)  
+2. [**How is it enabled?**](#how-is-it-enabled)
+3. [**What does "persistent" property do?**](#what-does-persistent-property-do)
+4. [**Chrome API(s) available to background page**](#chrome-apis-available-to-background-page)
+5. [**Permissions**](#permissions)
+6. [**What does BackgroundManager do?**](#what-does-backgroundmanager-do)
+
 ## Description
 The BackgroundManager exists in the [background page](https://developer.chrome.com/extensions/background_pages) of the google chrome extension. Only **ONE** instance of the background page (Another instance of the background page would be spawned for pages in incognito mode) will exist for the lifetime of an extension until it is terminated by disabling the extension or closing all chrome browser instances. The BackgroundManager's role in the extension is to listen for url changes in the chrome tabs and inform [content scripts](https://developer.chrome.com/extensions/content_scripts) using chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage).
 
