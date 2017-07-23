@@ -15,7 +15,7 @@ The one at the top is Github default color picker while the one at the bottom is
 + The stylesheet found in ```src/styles/colorpicker.css``` styles its own color picker
 
 ## Future enhancements
-There is some discussion about the addition of several default colors to the extension's own color picker found in [issue #1](../../issues/1). For now, the extension's own color picker has been **disabled**.
+There is some discussion about the addition of several default colors to the extension's own color picker found in [issue #1](../issues/1). For now, the extension's own color picker has been **disabled**.
 
 ## Built with
 Spectrum - <https://github.com/bgrins/spectrum>
