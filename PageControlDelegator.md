@@ -24,9 +24,40 @@ The PageControlDelegator primarily decides which page controller should be calle
 ```
 
 ## What does PageControlDelegator do?
-**1.**  It listens to the url change notification sent by the background page via chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage) and checks the head of the DOM for the location of the page. 
+**1.**  It listens to the url change notification sent by the background page via chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage).
 
-**2.**  After determining which page the user has landed on, PageControlDelegator calls the respective page controller (For now, there are only two primary page controllers, namely **IssuePageController** which handles the issue page and **LabelPageController** which handles the create new labels page) to handle the page.
+**2.**  When a url change notification is received by PageControlDelegator, it checks the head of the DOM for the location of the page. The following is a sample code fragment that checks for the page location:
+
+```javascript
+var location = document.head.querySelector("meta[name='analytics-location']");
+if(!location) {
+    return false;
+}
+
+var locationContent = location.getAttribute("content");
+if(typeof(locationContent) !== "string"){
+    return false;
+}
+
+switch(locationContent){
+    case this.AnalyticsContentForNewIssue:
+        return RunType.NEW_ISSUE;
+    case this.AnalyticsContentForNewPullRequest:
+        return RunType.NEW_PULL_REQUEST;
+    case this.AnalyticsContentForNewLabels:
+        return RunType.NEW_LABELS;
+    case this.AnalyticsContentForExistingIssue:
+        return RunType.EXISTING_ISSUE;
+    case this.AnalyticsContentForExistingPullRequest:
+        return RunType.EXISTING_PULL_REQUEST;
+    default:
+        break;
+}
+
+return RunType.NONE;
+```
+
+**3.**  After determining which page the user has landed on, PageControlDelegator calls the respective page controller (For now, there are only two primary page controllers, namely **IssuePageController** which handles the issue page and **LabelPageController** which handles the create new labels page) to handle the page.
 
 ## Special notes
 + PageControlDelegator resides on a [content script](https://developer.chrome.com/extensions/content_scripts) so it does not have access to many [chrome API(s)](https://developer.chrome.com/extensions/api_index). As such, if you require the use of those chrome API(s), you will have to notify the background page to run those API(s) and pass the results back to the content script using [chrome messaging API](https://developer.chrome.com/extensions/runtime#method-sendMessage).
