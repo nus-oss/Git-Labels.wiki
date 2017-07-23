@@ -2,11 +2,10 @@
 The LabelPageController contains the logic used to replace the default Github color picker with its own color picker and event handlers used to react to events emitted by the installed color picker.
 
 ## Comparison of color pickers
-The one at the top is Github default color picker while the one at the bottom is the extension's own color picker:
+The one on the left is Github default color picker while the one on the right is the extension's own color picker:
 
-![](https://github.com/GitHubExtensions/Git-Labels/blob/master/readme-resources/images/colorpicker.png)
-***
-![](https://github.com/GitHubExtensions/Git-Labels/blob/master/readme-resources/images/colorpicker.png)
+![](https://github.com/GitHubExtensions/Git-Labels/blob/master/readme-resources/images/wiki-default-color-picker.png)
+![](https://github.com/GitHubExtensions/Git-Labels/blob/master/readme-resources/images/wiki-own-color-picker.png)
 
 ## Overview of LabelPageController
 + The function ```overrideDropDownMenu()``` replaces the default Github color picker with its own color picker.
