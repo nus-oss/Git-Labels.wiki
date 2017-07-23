@@ -1,7 +1,13 @@
+## Contents
+1. [**Description**](#description)  
+2. [**List of Analytics-locations that are being currently used**](#list-of-analytics-locations-that-are-being-currently-used)
+3. [**What does PageControlDelegator do?**](#what-does-pagecontroldelegator-do)
+4. [**Special notes**](#special-notes)
+
 ## Description
 The PageControlDelegator primarily decides which page controller should be called for a particular GitHub page by examining the value of the content attribute found on the meta tag element with name attribute of "analytics-location".
 
-## All Analytics-locations currently used
+## List of Analytics-locations that are being currently used
 ### For new issues page:
 ```
 /<user-name>/<repo-name>/issues/new
