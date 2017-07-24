@@ -14,18 +14,30 @@ This wiki is the main source of information for developers working with (or cont
 
 ### More component details
 [BackgroundManager](./BackgroundManager)
+
 [PageControlDelegator](./PageControlDelegator)
+
 [LabelPageController](./LabelPageController)
+
 [IssuePageController](./IssuePageController)
+
 [LayoutManager](./LayoutManager)
+
 [ItemStorage](./ItemStorage)
+
 [SidebarFactory](./SidebarFactory)
+
 [LaunchButtonFactory](./LaunchButtonFactory)
+
 [SelectedLabelsFactory](./SelectedLabelsFactory)
+
 [SearchFactory](./SearchFactory)
+
 [LabelGroupsFactory](./LabelGroupsFactory)
 
 ### Additional information
 [Events](./Events)
+
 [Declaring Permissions](./Declaring-Permissions)
+
 [Updating the extension in the chrome web store](./Updating-the-extension-in-the-chrome-web-store)
