@@ -11,3 +11,7 @@
 ## Overview of SidebarFactory
 + You can create a DOM sidebar element using the ```create()``` function.
 + Initialize the sidebar state using the ```initializeSideBarState()``` function. If the sidebar has not been initialized, it will not work.
++ Below is the HTML representation of the element that it creates:
+```html
+<div class="git-flash-labels-sidebar ui right vertical inverted labeled wide sidebar menu">...</div>
+```
