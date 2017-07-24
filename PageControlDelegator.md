@@ -1,6 +1,6 @@
 ## Contents
 1. [**Description**](#description)  
-2. [**List of Analytics-locations that are being currently used**](#list-of-analytics-locations-that-are-being-currently-used)
+2. [**List of Analytics-locations that are currently being used**](#list-of-analytics-locations-that-are-currently-being-used)
 3. [**What does PageControlDelegator do?**](#what-does-pagecontroldelegator-do)
 4. [**Special notes**](#special-notes)
 
