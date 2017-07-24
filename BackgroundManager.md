@@ -39,7 +39,7 @@ chrome.tabs API
 chrome.webNavigation API
 ...
 ```
-To learn more, visit <https://developer.chrome.com/extensions/api_index> . There are many chrome API(s) that are only accessible in the background page so there may be some chrome API(s) that the content scripts may want to invoke that require the background page. As such, you should invoke those functions in the background page and pass data to the non-background pages using chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage).
+To learn more, visit <https://developer.chrome.com/extensions/api_index> . Occasionally, there may be situations when you need to invoke some chrome API(s) from non-background scripts but will be unable to do so because there exist some privileged chrome API(s) that can only be invoked from the background page and thus the proper way to call those functions would be to invoke them in the background page and pass the data to the non-background scripts using chrome [message passing API](https://developer.chrome.com/extensions/runtime#method-sendMessage).
 
 ## Permissions
 Before using most of chrome's API, you must declare permissions needed in the extension's manifest like shown below:
