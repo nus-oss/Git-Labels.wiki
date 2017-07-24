@@ -10,4 +10,4 @@
 
 ## Overview of SidebarFactory
 + You can create a DOM sidebar element using the ```create()``` function.
-+ Initialize the sidebar state using the ```initializeSideBarState()``` function. If the sidebars has not been initialized, it will not work.
++ Initialize the sidebar state using the ```initializeSideBarState()``` function. If the sidebar has not been initialized, it will not work.
