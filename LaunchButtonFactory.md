@@ -11,3 +11,7 @@ The one on the left is in its default state while the one on the right is in its
 + You can create a launch button element with event handlers attached by calling the ```create(buttonText)``` function.
 + The launch button element returned from the ```create(buttonText)``` function is set to hidden by setting the css property for display to none.
 + Attach hover listeners to the launch button by calling the ```attachListenersToLaunchButton()``` function.
++ Below is the HTML representation of the element that it creates:
+```html
+<div class="git-flash-labels-sidebar-launch-button launch-container">...</div>
+```
