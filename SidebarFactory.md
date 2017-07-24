@@ -5,8 +5,8 @@
 ![](https://github.com/GitHubExtensions/Git-Labels/blob/master/readme-resources/images/wiki-empty-sidebar-preview.png)
 
 ## Events subscribed
-+ **search-bar/apply-selected-labels** - reacts by hiding the sidebar
-+ **search-bar/escape-key-triggered** - reacts by hiding the sidebar
++ ```search-bar/apply-selected-labels``` - reacts by hiding the sidebar
++ ```search-bar/escape-key-triggered``` - reacts by hiding the sidebar
 
 ## Overview of SidebarFactory
 + You can create a sidebar element using the ```create()``` function.
