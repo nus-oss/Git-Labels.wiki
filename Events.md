@@ -11,9 +11,10 @@ PubSub.publish("group-label/unselect-item", {itemID: itemID} );
 PubSub.publishSync("group-label/unselect-item", {itemID: itemID} );
 ```
 
-### subscribing to events
+### Subscribing to events
 ```javascript
 PubSub.subscribe("side-bar-ui/update-data", this.handleDestroyedEvent.bind(this) );
 ```
 
+### Learn more
 To learn more about PubSubJS, you can visit <https://github.com/mroderick/PubSubJS>
