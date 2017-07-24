@@ -27,7 +27,7 @@ NewIssuePageController.prototype.run = function(layoutManager) {
 ``` 
 
 ### ExistingIssuePageController
-+ Before it retrieves data from the page or makes any changes to the page, it checks if the user has permissions to add labels on the new issue/pull request page by calling the ```hasPermissionToManageLabels()``` method.
++ Before it retrieves data from the page or makes any changes to the page, it checks if the user has permissions to add labels on the existing issue/pull request page by calling the ```hasPermissionToManageLabels()``` method.
 + All the repository's Github labels are **NOT** loaded along with the existing issue/pull request page and therefore you need to use the ```retrieveInitialLabelsFromGETRequest(updateType)``` method to retrieve all GitHub labels via a POST request. Once a response is received, the ```processInitialGETResponse(updateType)``` event handler is invoked to update the extension's UI accordingly.
 + When the user applies the labels on page B while having the same issue opened in both page A and page B, the selected labels would also update for page A. The ```updateUI()``` event handler will be invoked when updates made to the GitHub discussion sidebar have been detected. ```updateUI()``` will check if any selection changes have occurred and calls ```retrieveLabelsFromGETRequest()``` to update the extension's UI accordingly if changes made to the selection of labels were observed 
 + The following code is a brief overview of the initial execution flow that takes place in **ExistingIssuePageController**:
