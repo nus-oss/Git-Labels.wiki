@@ -31,3 +31,7 @@ The LabelGroupsFactory is a UI component factory which constructs the label grou
 ```html
 <div class="group-container ui raised segment" data-group-id="265253e8-a7ec-550c-a1db-85084ce11def" data-group-type="0">...</div>
 ```
+
+## Overview of LabelGroupsFactory
++ Use ```create()``` function to construct a group container containing all **LabelGroup** sorted in the order of dot, dashed, non-grouped and then alphabetically.
++ Sorting of **LabelGroup** is performed within the ```createLabelGroupsList(storage, instanceID)``` function.
